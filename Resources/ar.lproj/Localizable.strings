@@ -1,0 +1,5 @@
+"menu.heading" = "اختر الشاشة التي تريد تعتيمها";
+"menu.quit" = "إنهاء";
+"display.restore" = "استعادة عرض ⁨%@⁩";
+"display.blackout" = "تعتيم شاشة ⁨%@⁩";
+"display.number" = "الشاشة %d";

@@ -1,0 +1,5 @@
+"menu.heading" = "Bildschirm zum Abdunkeln auswählen";
+"menu.quit" = "Beenden";
+"display.restore" = "Anzeige auf %@ wiederherstellen";
+"display.blackout" = "%@ abdunkeln";
+"display.number" = "Bildschirm %d";

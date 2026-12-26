@@ -1,0 +1,5 @@
+"menu.heading" = "选择要黑屏的显示器";
+"menu.quit" = "退出";
+"display.restore" = "恢复 %@ 的显示";
+"display.blackout" = "让 %@ 黑屏";
+"display.number" = "显示器 %d";

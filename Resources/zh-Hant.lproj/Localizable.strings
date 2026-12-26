@@ -1,0 +1,5 @@
+"menu.heading" = "選擇要顯示黑畫面的顯示器";
+"menu.quit" = "結束";
+"display.restore" = "恢復 %@ 的顯示";
+"display.blackout" = "讓 %@ 顯示黑畫面";
+"display.number" = "顯示器 %d";

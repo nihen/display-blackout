@@ -1,0 +1,5 @@
+"menu.heading" = "Elige la pantalla que quieres poner en negro";
+"menu.quit" = "Salir";
+"display.restore" = "Restaurar %@";
+"display.blackout" = "Poner %@ en negro";
+"display.number" = "Pantalla %d";

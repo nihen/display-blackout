@@ -1,0 +1,5 @@
+"menu.heading" = "Select a display to black out";
+"menu.quit" = "Quit";
+"display.restore" = "Restore %@";
+"display.blackout" = "Black out %@";
+"display.number" = "Display %d";

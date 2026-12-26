@@ -1,0 +1,5 @@
+"menu.heading" = "Выберите экран для затемнения";
+"menu.quit" = "Завершить";
+"display.restore" = "Восстановить изображение на %@";
+"display.blackout" = "Затемнить экран %@";
+"display.number" = "Экран %d";

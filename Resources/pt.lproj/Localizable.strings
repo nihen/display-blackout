@@ -1,0 +1,5 @@
+"menu.heading" = "Selecione a tela que deseja escurecer";
+"menu.quit" = "Sair";
+"display.restore" = "Restaurar %@";
+"display.blackout" = "Escurecer %@";
+"display.number" = "Tela %d";

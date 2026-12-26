@@ -1,0 +1,5 @@
+"menu.heading" = "黒くするディスプレイを選択";
+"menu.quit" = "終了";
+"display.restore" = "%@ を元に戻す";
+"display.blackout" = "%@ を黒くする";
+"display.number" = "ディスプレイ %d";

@@ -1,0 +1,5 @@
+"menu.heading" = "Pilih layar yang ingin digelapkan";
+"menu.quit" = "Keluar";
+"display.restore" = "Pulihkan tampilan %@";
+"display.blackout" = "Gelapkan layar %@";
+"display.number" = "Layar %d";

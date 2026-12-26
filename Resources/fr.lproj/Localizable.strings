@@ -1,0 +1,5 @@
+"menu.heading" = "Choisissez l’écran à masquer";
+"menu.quit" = "Quitter";
+"display.restore" = "Rétablir l’affichage de %@";
+"display.blackout" = "Masquer l’écran %@";
+"display.number" = "Écran %d";
